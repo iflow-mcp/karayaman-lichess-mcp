@@ -1,11 +1,10 @@
 {
-  "name": "lichess-mcp",
+  "name": "@iflow-mcp/karayaman-lichess-mcp",
   "version": "0.1.0",
   "description": "Lichess Model Context Protocol integration - interact with Lichess API through natural language",
-  "private": true,
   "type": "module",
   "bin": {
-    "lichess-mcp": "./build/index.js"
+    "iflow-mcp-karayaman-lichess-mcp": "./build/index.js"
   },
   "files": [
     "build"
